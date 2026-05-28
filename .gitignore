@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+*.env.local
+
+# Data & DB
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Output files (translated content)
+output/
+downloads/
+
+# Logs
+*.log
+logs/
+
+# Node / Frontend build
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Temp
+*.tmp
+*.bak
